@@ -1,7 +1,7 @@
 # Credit_Card_Transaction_Analysis
 A dynamic dashboard designed to provide real-time, actionable insights into credit card operations, transaction patterns, and customer demographics. This project enables financial stakeholders to effectively monitor key performance indicators (KPIs), track revenue streams, and analyze consumer spending behavior.
 
-## 📊 Dashboard Previews
+## Dashboard Previews
 ### 1. Credit Card Transaction Report
 > Focuses on operational metrics, revenue streams, and transactional trends.
 * **Key Metrics:** Revenue, Total Interest, Transaction Amount, At Risk Revenue, Transaction Frequency, Profit
@@ -9,7 +9,7 @@ A dynamic dashboard designed to provide real-time, actionable insights into cred
 * **Drill Though:** Expense Type baars are drilled through Analysis showing type of payment method used among( Online, Swipe and Chip) based on age group.
 * **Page Navigation:** Button navigated to Decomposition Tree showing analysis of Total Revolving Balance.
 * **Screenshots**:
-<img width="892" height="498" alt="Credit_card_transaction_report" src="https://github.com/user-attachments/assets/beac8c42-9188-4eb9-a56a-6f9961c93cf8" />
+<img width="895" height="495" alt="Credit_card_transaction_report" src="https://github.com/user-attachments/assets/48097604-52f9-4be1-8156-390a6d40a53c" />
 <img width="650" height="401" alt="Drill_through_page" src="https://github.com/user-attachments/assets/86aada48-56e7-47bb-9e7d-90f049fcaf84" />
 <img width="781" height="410" alt="Analysis_of_revolving_bal" src="https://github.com/user-attachments/assets/7dc614c9-d1c6-4427-8971-f50c98af27d7" />
 
