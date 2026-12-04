@@ -23,7 +23,7 @@ A dynamic dashboard designed to provide real-time, actionable insights into cred
 * **Screenshot**:
 <img width="851" height="488" alt="Credit_card_customer_report" src="https://github.com/user-attachments/assets/f01fbc6d-c4a6-437b-85ca-7dd53b0e88ab" />
 
-## 🚀 Key Insights & Findings
+## Key Insights & Findings
 * Bill payment transactions emerged as the largest contributor to overall credit card revenue.
 * Blue Card customers generated 83.49% of total revenue, making them the most valuable customer segment.
 * Swipe transactions accounted for 66.93% of total transaction volume, indicating strong preference for traditional payment methods.
@@ -38,14 +38,14 @@ A dynamic dashboard designed to provide real-time, actionable insights into cred
 * Nearly 74.3% of customer acquisition spending was associated with customers who did not activate their cards within 30 days.
  
 
-## 🛠️ Tech Stack & Skills Used
+## Tech Stack & Skills Used
 
 * **Business Intelligence:** Microsoft Power BI Desktop
 * **Database / Data Source:**  Flat CSV Files
 * **Data Transformation:** Power Query (ETL process, data cleaning, custom column creation)
 * **Analytical Calculations:** DAX (Data Analysis Expressions) for time-intelligence and custom KPIs
 
-## 📈 DAX Formulas & Custom Metrics
+## DAX Formulas & Custom Metrics
 
 Below are examples of the custom time-intelligence metrics created for this analysis:
 
